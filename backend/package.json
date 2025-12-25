@@ -1,0 +1,63 @@
+{
+  "name": "physical-ai-backend",
+  "version": "1.0.0",
+  "description": "Backend API server for Physical AI & Humanoid Robotics documentation",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "docusaurus": "docusaurus",
+    "docs:dev": "docusaurus start",
+    "docs:build": "docusaurus build",
+    "docs:swizzle": "docusaurus swizzle",
+    "docs:deploy": "docusaurus deploy",
+    "docs:clear": "docusaurus clear",
+    "docs:serve": "docusaurus serve",
+    "docs:write-translations": "docusaurus write-translations",
+    "docs:write-heading-ids": "docusaurus write-heading-ids",
+    "build": "npm run docs:build && echo 'Documentation build completed'",
+    "test": "jest"
+  },
+  "dependencies": {
+    "@docusaurus/core": "2.0.0-beta.6",
+    "@docusaurus/preset-classic": "2.0.0-beta.6",
+    "@mdx-js/react": "^1.6.21",
+    "@svgr/webpack": "^5.5.0",
+    "clsx": "^1.1.1",
+    "file-loader": "^6.2.0",
+    "prism-react-renderer": "^1.2.1",
+    "react": "^17.0.1",
+    "react-dom": "^17.0.1",
+    "url-loader": "^4.1.1",
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "jest": "^29.6.2"
+  },
+  "browserslist": {
+    "production": [
+      ">0.5%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "keywords": [
+    "robotics",
+    "ai",
+    "nvidia-isaac",
+    "ros2",
+    "humanoid-robotics",
+    "documentation",
+    "physical-ai"
+  ],
+  "author": "Physical AI & Humanoid Robotics Course",
+  "license": "MIT"
+}

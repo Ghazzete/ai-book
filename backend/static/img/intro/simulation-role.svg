@@ -1,0 +1,56 @@
+<svg width="800" height="500" xmlns="http://www.w3.org/2000/svg">
+  <rect width="100%" height="100%" fill="#f8fafc"/>
+
+  <!-- Simulation box -->
+  <rect x="100" y="100" width="250" height="300" fill="#dbeafe" stroke="#3b82f6" stroke-width="2" rx="10"/>
+  <text x="225" y="130" font-family="Arial" font-size="16" text-anchor="middle" fill="#1e40af" font-weight="bold">
+    Simulation
+  </text>
+  <text x="225" y="160" font-family="Arial" font-size="12" text-anchor="middle" fill="#475569">
+    (Gazebo, Isaac Sim)
+  </text>
+  <circle cx="225" cy="220" r="40" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="225" y="225" font-family="Arial" font-size="14" text-anchor="middle" fill="#1e40af">
+    Robot
+  </text>
+  <rect x="185" y="280" width="80" height="40" fill="#93c5fd" stroke="#2563eb" stroke-width="2" rx="5"/>
+  <text x="225" y="305" font-family="Arial" font-size="12" text-anchor="middle" fill="#1e40af">
+    Environment
+  </text>
+
+  <!-- Real World box -->
+  <rect x="450" y="100" width="250" height="300" fill="#f0fdf4" stroke="#22c55e" stroke-width="2" rx="10"/>
+  <text x="575" y="130" font-family="Arial" font-size="16" text-anchor="middle" fill="#16a34a" font-weight="bold">
+    Real World
+  </text>
+  <text x="575" y="160" font-family="Arial" font-size="12" text-anchor="middle" fill="#475569">
+    (Physical Robot)
+  </text>
+  <circle cx="575" cy="220" r="40" fill="#bbf7d0" stroke="#16a34a" stroke-width="2"/>
+  <text x="575" y="225" font-family="Arial" font-size="14" text-anchor="middle" fill="#16a34a">
+    Robot
+  </text>
+  <rect x="535" y="280" width="80" height="40" fill="#86efac" stroke="#22c55e" stroke-width="2" rx="5"/>
+  <text x="575" y="305" font-family="Arial" font-size="12" text-anchor="middle" fill="#16a34a">
+    Environment
+  </text>
+
+  <!-- Arrows showing the relationship -->
+  <line x1="350" y1="220" x2="450" y2="220" stroke="#64748b" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <line x1="450" y1="250" x2="350" y2="250" stroke="#64748b" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+  <!-- Arrowhead definition -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7"
+      refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <text x="400" y="210" font-family="Arial" font-size="12" text-anchor="middle" fill="#475569">
+    Test & Train
+  </text>
+  <text x="400" y="270" font-family="Arial" font-size="12" text-anchor="middle" fill="#475569">
+    Deploy & Validate
+  </text>
+</svg>

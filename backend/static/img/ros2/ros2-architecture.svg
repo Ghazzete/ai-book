@@ -1,0 +1,81 @@
+<svg width="800" height="500" xmlns="http://www.w3.org/2000/svg">
+  <rect width="100%" height="100%" fill="#f8fafc"/>
+
+  <!-- DDS Layer -->
+  <rect x="50" y="50" width="700" height="80" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="2" rx="10"/>
+  <text x="400" y="80" font-family="Arial" font-size="18" text-anchor="middle" fill="#0369a1" font-weight="bold">
+    DDS (Data Distribution Service)
+  </text>
+  <text x="400" y="105" font-family="Arial" font-size="14" text-anchor="middle" fill="#0369a1">
+    Communication Middleware
+  </text>
+
+  <!-- ROS 2 Client Libraries -->
+  <rect x="100" y="160" width="150" height="80" fill="#dcfce7" stroke="#22c55e" stroke-width="2" rx="10"/>
+  <text x="175" y="190" font-family="Arial" font-size="16" text-anchor="middle" fill="#166534" font-weight="bold">
+    rclcpp
+  </text>
+  <text x="175" y="210" font-family="Arial" font-size="12" text-anchor="middle" fill="#166534">
+    (C++)
+  </text>
+
+  <rect x="325" y="160" width="150" height="80" fill="#dcfce7" stroke="#22c55e" stroke-width="2" rx="10"/>
+  <text x="400" y="190" font-family="Arial" font-size="16" text-anchor="middle" fill="#166534" font-weight="bold">
+    rclpy
+  </text>
+  <text x="400" y="210" font-family="Arial" font-size="12" text-anchor="middle" fill="#166534">
+    (Python)
+  </text>
+
+  <rect x="550" y="160" width="150" height="80" fill="#dcfce7" stroke="#22c55e" stroke-width="2" rx="10"/>
+  <text x="625" y="190" font-family="Arial" font-size="16" text-anchor="middle" fill="#166534" font-weight="bold">
+    rcl
+  </text>
+  <text x="625" y="210" font-family="Arial" font-size="12" text-anchor="middle" fill="#166534">
+    (Common)
+  </text>
+
+  <!-- ROS 2 Nodes -->
+  <rect x="100" y="270" width="150" height="80" fill="#ffedd5" stroke="#f97316" stroke-width="2" rx="10"/>
+  <text x="175" y="300" font-family="Arial" font-size="16" text-anchor="middle" fill="#c2410c" font-weight="bold">
+    Perception
+  </text>
+  <text x="175" y="320" font-family="Arial" font-size="12" text-anchor="middle" fill="#c2410c">
+    Node
+  </text>
+
+  <rect x="325" y="270" width="150" height="80" fill="#ffedd5" stroke="#f97316" stroke-width="2" rx="10"/>
+  <text x="400" y="300" font-family="Arial" font-size="16" text-anchor="middle" fill="#c2410c" font-weight="bold">
+    Controller
+  </text>
+  <text x="400" y="320" font-family="Arial" font-size="12" text-anchor="middle" fill="#c2410c">
+    Node
+  </text>
+
+  <rect x="550" y="270" width="150" height="80" fill="#ffedd5" stroke="#f97316" stroke-width="2" rx="10"/>
+  <text x="625" y="300" font-family="Arial" font-size="16" text-anchor="middle" fill="#c2410c" font-weight="bold">
+    Driver
+  </text>
+  <text x="625" y="320" font-family="Arial" font-size="12" text-anchor="middle" fill="#c2410c">
+    Node
+  </text>
+
+  <!-- Communication arrows -->
+  <line x1="250" y1="200" x2="325" y2="200" stroke="#64748b" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <line x1="475" y1="200" x2="550" y2="200" stroke="#64748b" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <line x1="175" y1="240" x2="175" y2="270" stroke="#64748b" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <line x1="400" y1="240" x2="400" y2="270" stroke="#64748b" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <line x1="625" y1="240" x2="625" y2="270" stroke="#64748b" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+  <!-- Arrowhead definition -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7"
+      refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <text x="200" y="20" font-family="Arial" font-size="20" text-anchor="middle" fill="#1e293b" font-weight="bold">
+    ROS 2 Architecture for Humanoid Robotics
+  </text>
+</svg>

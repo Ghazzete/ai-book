@@ -1,0 +1,10 @@
+.roboticsHero {
+  background: linear-gradient(135deg, #1a2a6c, #2563eb, #0f766e) !important;
+}
+
+.buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}

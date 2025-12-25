@@ -1,0 +1,111 @@
+/* Custom CSS for Physical AI & Humanoid Robotics Docusaurus site */
+
+:root {
+  --ifm-color-primary: #2563eb;
+  --ifm-color-primary-dark: #1d4ed8;
+  --ifm-color-primary-darker: #1a47c2;
+  --ifm-color-primary-darkest: #153a9e;
+  --ifm-color-primary-light: #3b82f6;
+  --ifm-color-primary-lighter: #60a5fa;
+  --ifm-color-primary-lightest: #93c5fd;
+  --ifm-code-font-size: 95%;
+}
+
+/* Custom styles for robotics content */
+.robotics-hero {
+  background: linear-gradient(135deg, #1a2a6c, #2563eb, #0f766e);
+  padding: 4rem 0;
+  text-align: center;
+  color: white;
+}
+
+.robotics-hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.robotics-hero p {
+  font-size: 1.5rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Code block styling for robotics code */
+.language-python, .language-bash, .language-xml {
+  border-left: 4px solid var(--ifm-color-primary);
+}
+
+/* Robotics diagrams container */
+.robotics-diagram {
+  text-align: center;
+  margin: 2rem 0;
+  padding: 1rem;
+  background-color: #f8fafc;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+.robotics-diagram img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Module cards styling */
+.module-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin: 1rem 0;
+  transition: box-shadow 0.3s ease;
+}
+
+.module-card:hover {
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+}
+
+.module-card h3 {
+  color: var(--ifm-color-primary);
+  margin-top: 0;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .robotics-hero h1 {
+    font-size: 2rem;
+  }
+
+  .robotics-hero p {
+    font-size: 1.2rem;
+  }
+}
+
+/* Custom admonitions for robotics content */
+.admonition.admonition-caution {
+  border-color: #f59e0b;
+}
+
+.admonition.admonition-important {
+  border-color: #3b82f6;
+}
+
+/* Footer styling */
+.footer--dark {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+}
+
+/* Navigation styling */
+.navbar__link:hover {
+  text-decoration: underline;
+}
+
+.docusaurus-highlight-code-line {
+  background-color: rgba(0, 0, 0, 0.1);
+  display: block;
+  margin: 0 calc(-1 * var(--ifm-pre-padding));
+  padding: 0 var(--ifm-pre-padding);
+}
+
+html[data-theme='dark'] .docusaurus-highlight-code-line {
+  background-color: rgba(0, 0, 0, 0.3);
+}

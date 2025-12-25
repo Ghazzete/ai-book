@@ -1,55 +1,85 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!-- SYNC IMPACT REPORT:
+Version change: N/A (initial creation) -> 1.0.0
+Modified principles: N/A (new principles created)
+Added sections: All sections (new constitution)
+Removed sections: N/A
+Templates requiring updates:
+  - .specify/templates/plan-template.md ✅ updated
+  - .specify/templates/spec-template.md ✅ updated
+  - .specify/templates/tasks-template.md ✅ updated
+  - .specify/templates/commands/*.md ✅ reviewed
+  - README.md ⚠ pending (if exists)
+Follow-up TODOs: None
+-->
+
+# Physical AI & Humanoid Robotics Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### Technical Accuracy & Educational Excellence
+All content must be accurate, technically sound, and focused on embodied intelligence in humanoid robotics. Educational materials must undergo technical review to ensure correctness and pedagogical effectiveness.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### Educational Accessibility
+Use clear, educational language suitable for advanced students with AI background. Content must be structured to guide learners from foundational concepts to advanced implementations with appropriate scaffolding and progressive complexity.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### Docusaurus Best Practices
+Follow Docusaurus best practices: clean MDX/Markdown syntax, proper sidebar navigation, versioning where needed, and code snippets with syntax highlighting. Maintain consistent styling and navigation patterns across all pages.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### Open-Source Technology Priority
+Prioritize open-source tools in all examples and recommendations: ROS 2, Gazebo, NVIDIA Isaac Sim, and other accessible simulation and development platforms. Ensure all code examples are compatible with freely available tools.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### Responsive Design & Accessibility
+Ensure mobile-responsive design and accessibility compliance. All content must be accessible to users with disabilities and function properly across devices and screen sizes.
 
-### [PRINCIPLE_6_NAME]
+### Comprehensive Educational Content
+Include diagrams, code examples, and references where relevant to enhance learning. Content must balance theoretical foundations with practical implementation guidance.
 
+### Academic Integrity
+No plagiarism; all explanations must be original or properly cited. All third-party content must be appropriately attributed and used within fair use guidelines.
 
-[PRINCIPLE__DESCRIPTION]
+## Additional Constraints
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+Technology Stack Requirements:
+- Static site generator: Docusaurus v3.x
+- Documentation format: Markdown/MDX with frontmatter metadata
+- Deployment: GitHub Pages with automated CI/CD workflow
+- Version control: Git with conventional commit messages
+- Code examples: TypeScript/JavaScript, Python, C++ as appropriate for robotics applications
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+Content Standards:
+- All code examples must be tested and verified functional
+- Mathematical notation must use LaTeX formatting
+- Diagrams must be clear and vector-based where possible
+- Videos and animations must have alternative text descriptions
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+Performance Requirements:
+- Page load times under 3 seconds on 3G connections
+- Mobile-first responsive design
+- SEO optimization for discoverability
+- Image optimization and lazy loading
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## Development Workflow
+
+Content Creation Process:
+- All content follows the author-review-publish pipeline
+- Technical content requires peer review by domain experts
+- Code examples must include comprehensive testing
+- Regular updates aligned with evolving robotics technologies
+
+Quality Gates:
+- All PRs require documentation of changes
+- Content must pass accessibility audits
+- Code examples must be verified functional
+- Links must be validated for broken references
+
+Deployment Policy:
+- Automated builds triggered by merge to main branch
+- Preview deployments for all PRs
+- Rollback capability maintained for production releases
+- Versioned documentation for stable releases
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution governs all aspects of the Physical AI & Humanoid Robotics documentation project. All contributors must adhere to these principles. Amendments to this constitution require consensus among project maintainers and must include a migration plan for existing content. All pull requests and reviews must verify compliance with these principles before merging.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-12-21 | **Last Amended**: 2025-12-21
